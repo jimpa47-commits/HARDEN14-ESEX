@@ -1,4 +1,4 @@
-const CACHE_NAME = 'harden14-esex-v3';
+const CACHE_NAME = 'harden14-esex-v4';
 const APP_FILES = [
   './',
   './index.html',
